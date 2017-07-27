@@ -1,4 +1,5 @@
 Welcome to the mvc_reports wiki!
+## Macro module names
 
 Module 1 - Schedule Data Controllers
 
@@ -17,3 +18,11 @@ Module 7 - SchupdRawDataPasting Macros
 Module 8 - Schedule Raw Data Pasting from WBES
 
 Module 9 - Pasting Data from old reporting files
+
+## Files generated for SCADA reports
+1. shrdrl.txt
+2. genschact
+3. volttemp
+4. stategen.csv
+5. UI_Report.xlsx
+
