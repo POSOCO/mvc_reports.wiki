@@ -7,7 +7,8 @@
 6. We used **MVC** approach which reduces data duplication and sheets dependencies.
 7. This solution is more **modular** with **scope** for improvement and new data additions.
 8. User can **manually** change faulty data, since the sheets with formulas are duplicated and **protected** with password
-9. Easy **debugging** since the data of each kind is present in one sheet
+9. Easy **debugging** since the data of each kind is present in one sheet.
+10. Since we created custom functions like NAG_TAB_SEARCH and segregated data of each kind into respective sheets, it is **easy** to create **new reports**.
 
 ## Limitations
 1. The **sheet names** cant be changed
