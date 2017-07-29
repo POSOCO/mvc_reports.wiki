@@ -9,6 +9,7 @@
 8. User can **manually** change faulty data, since the sheets with formulas are duplicated and **protected** with password
 9. Easy **debugging** since the data of each kind is present in one sheet.
 10. Since we created custom functions like NAG_TAB_SEARCH and segregated data of each kind into respective sheets, it is **easy** to create **new reports**.
+11. The **size **of the base data excel file is big due to duplicate sheets that enable user entry of faulty values
 
 ## Limitations
 1. The **sheet names** cant be changed
