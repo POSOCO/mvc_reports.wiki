@@ -1,5 +1,3 @@
-# Pros and Cons
-
 ## Advantages of this excel reporting solution.
 1. No **#REF!** problem because we do not specify cell ranges instead we use custom formulas.
 2. We can jumble source data rows and columns because we link source data via strings but not cell addresses and cell ranges.
